@@ -1,8 +1,8 @@
 # Accidentalidad vial en Bogotá: preparación, análisis y visualización de datos
 
-**Aprendiz:** david vargas franco · **Ficha:** 3169901\
-**Actividad:** GA1-220501094-01-AA1-EV09 (SENA)\
-**Proyecto:** Preparación, limpieza y estructuración de datos con Pandas\
+**Aprendiz:** David Vargas Franco · **Ficha:** 3169901  
+**Actividad:** GA1-220501094-01-AA1-EV09 (SENA)  
+**Proyecto:** Accidentalidad vial en Bogotá: análisis de datos con Pandas  
 **Cobertura:** Bogotá, Colombia, año 2025.
 
 ## 1. Propósito
@@ -88,6 +88,7 @@ accidentalidad-Colombia/
 
 ## 5. Preparación y limpieza de datos
 
+<<<<<<< HEAD
 Se trabajó principalmente con tres tablas del Anuario de Siniestralidad Vial 2025:
 
 | Tabla          | Registros originales | Columnas |
@@ -314,6 +315,11 @@ cd EV06
 ### Crear y activar el entorno virtual en Windows
 
 ```
+=======
+```bash
+git clone <https://github.com/peaceathome316-Tic/EV06.git>
+cd <accidentalidad-Colombia>
+>>>>>>> main
 python -m venv .venv
 .venv\Scripts\activate
 ```
