@@ -1,5 +1,4 @@
-:::writing{variant="document" id="73184"}
-# Informe analítico: accidentalidad vial en Bogotá durante 2025
+﻿# Informe analítico: accidentalidad vial en Bogotá durante 2025
 
 **Aprendiz:** David vargas franco 
 **Ficha:** 3169901 
@@ -96,7 +95,7 @@ Finalmente, se revisaron las tablas y visualizaciones para identificar los princ
 
 **Figura 1. Distribución de siniestros por hora**
 
-![alt text](figures/crashes_by_hour.png)
+![Cantidad de siniestros viales por hora del día](figures/crashes_by_hour.png)
 El análisis de la hora de ocurrencia permitió identificar que las 7:00 a. m. fue el horario con mayor cantidad de siniestros, con 789 casos.
 
 También se encontraron frecuencias importantes en los siguientes horarios:
@@ -128,7 +127,7 @@ El viernes fue el día con mayor cantidad de siniestros, con 1.826 casos, seguid
 Se observa una mayor frecuencia de siniestros durante los días laborales y el sábado. El domingo presentó la menor cantidad de casos.
 
 **Figura 2. Distribución de siniestros por día de la semana**
-![alt text](figures/crashes_by_weekday.png)
+![Cantidad de siniestros viales por día de la semana](figures/crashes_by_weekday.png)
 
 ### 7.3. Distribución por localidad
 
@@ -148,7 +147,7 @@ El análisis territorial permitió identificar las localidades con mayor cantida
 Kennedy presentó la mayor concentración de siniestros, seguida de Suba y Engativá. Estos resultados permiten reconocer zonas que merecen atención prioritaria en las estrategias de seguridad vial.
 
 **Figura 3. Distribución de siniestros por localidad**
-![alt text](figures/crashes_by_locality.png)
+![Cantidad de siniestros viales por localidad de Bogotá](figures/crashes_by_locality.png)
 
 ### 7.4. Clases de vehículos involucradas
 
@@ -167,7 +166,7 @@ Los resultados muestran una participación destacada de las motocicletas en los 
 **Nota:** Estas cantidades corresponden a registros de vehículos, no al número de siniestros. En un mismo siniestro puede estar involucrado más de un vehículo.
 
 **Figura 4. Participación de las clases de vehículos**
-![alt text](figures/vehicle_class_involvement.png)
+![Registros de vehículos involucrados por clase](figures/vehicle_class_involvement.png)
 
 ### 7.5. Gravedad de los siniestros
 
@@ -178,23 +177,23 @@ Adicionalmente, los registros de actores viales reportaron 19.605 personas herid
 Esta diferencia se debe a que un siniestro puede involucrar a varias personas, por lo que no deben confundirse los eventos viales con la cantidad de víctimas.
 
 ### 7.6. Participación de siniestros con víctimas fatales por localidad
-![alt text](figures/fatal_share_by_locality.png)
+![Proporción de siniestros con fallecidos por localidad](figures/fatal_share_by_locality.png)
 Esta visualización permite comparar la proporción de siniestros con víctimas fatales entre las localidades. Complementa el análisis de frecuencias, pues una mayor cantidad de siniestros no implica necesariamente una mayor proporción de eventos fatales.
 
 ### 7.7. Relación entre hora y día de la semana
-![alt text](figures/heatmap_hour_weekday.png)
+![Distribución de siniestros según hora y día de la semana](figures/heatmap_hour_weekday.png)
 El mapa de calor permite observar cómo se distribuyen los siniestros según la combinación de hora y día de la semana, facilitando la identificación de concentraciones temporales.
 
 ### 7.8. Distribución horaria según gravedad
-![alt text](figures/hour_by_severity_boxplot.png)
+![Distribución de las horas de ocurrencia según gravedad](figures/hour_by_severity_boxplot.png)
 Este gráfico permite comparar la distribución de las horas de ocurrencia según la gravedad registrada en los siniestros.
 
 ### 7.9. Relación entre vehículos y actores viales
-![alt text](figures/vehicles_vs_actors_scatter.png)
+![Relación entre registros de vehículos y actores viales](figures/vehicles_vs_actors_scatter.png)
 Esta visualización permite explorar la relación entre la cantidad de vehículos y actores viales registrados en los siniestros integrados.
 
 ### 7.10. Distribución de siniestros por mes
-![alt text](figures/crashes_by_month.png)
+![Cantidad de siniestros viales por mes](figures/crashes_by_month.png)
 Esta visualización permite observar cómo se distribuyeron los siniestros durante los meses de 2025 e identificar posibles variaciones a lo largo del año.
 
 ## 8. Hallazgos principales
@@ -265,3 +264,5 @@ OpenAI. (2025). *ChatGPT* [Modelo de lenguaje de gran tamaño]. https://chatgpt.
 Secretaría Distrital de Movilidad. (s. f.). *Siniestros viales consolidados Bogotá D. C.* Datos Abiertos Bogotá. https://datosabiertos.bogota.gov.co/dataset/siniestros-viales-consolidados-bogota-d-c
 
 The pandas development team. (2020). *pandas-dev/pandas: Pandas* [Software]. Zenodo. https://doi.org/10.5281/zenodo.3509134
+
+
